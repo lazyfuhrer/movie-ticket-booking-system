@@ -350,7 +350,7 @@ This is how temporary (5‑minute) seat booking works end-to-end:
      - Shows a banner like **“Time remaining: 4:59”** and the list of blocked seats.
      - Renders these seats as **yellow** (`BLOCKED`) with a label like “Blocked by you”.
    - If the timer reaches `0`:
-     - `blockedSeats` and `selectedSeats` are cleared on the client.
+     - `blockedSeats` and `selectedSeats` are cleared on client.
      - The Redis keys also expire automatically, so those seats become available again globally.
 
 4. **Confirming the booking**
