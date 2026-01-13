@@ -1,0 +1,29 @@
+# Backend .dockerignore
+node_modules
+npm-debug.log
+.env
+.env.local
+.DS_Store
+dist
+build
+coverage
+.vscode
+.idea
+*.log
+.git
+.gitignore
+
+# Frontend .dockerignore
+node_modules
+npm-debug.log
+.env
+.env.local
+.DS_Store
+dist
+build
+coverage
+.vscode
+.idea
+*.log
+.git
+.gitignore
